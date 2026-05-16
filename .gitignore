@@ -1,0 +1,38 @@
+# ignore data folder contents but keep python files
+data/*
+!data/*.py
+!data/__init__.py
+*.zip
+
+
+# model checkpoints and logs
+checkpoints/
+logs/
+figures/
+
+# python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# virtual environments
+venv/
+env/
+.venv/
+
+# jupyter / colab
+.ipynb_checkpoints/
+*.ipynb
+
+# os junk
+.DS_Store
+Thumbs.db
+
+# ide
+.vscode/
+.idea/
+
+# inference results and outputs
+results/
